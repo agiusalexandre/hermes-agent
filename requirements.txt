@@ -24,7 +24,7 @@ fal-client
 
 # mini-swe-agent dependencies (for terminal tool)
 # Note: Install mini-swe-agent itself with: pip install -e ./mini-swe-agent
-litellm>=1.75.5
+litellm>=1.83.10
 typer
 platformdirs
 
@@ -37,4 +37,4 @@ croniter
 # Optional: For messaging platform integrations (gateway)
 python-telegram-bot>=20.0
 discord.py>=2.0
-aiohttp>=3.9.0
+aiohttp>=3.13.4
